@@ -1,0 +1,114 @@
+psql:sql/00_reset.sql:2: NOTICE:  schema "carsharing" does not exist, skipping
+DROP SCHEMA
+BEGIN
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+COMMIT
+BEGIN
+SET
+INSERT 0 4
+INSERT 0 3
+INSERT 0 3
+INSERT 0 7
+ setval 
+--------
+      4
+(1 row)
+
+ setval 
+--------
+      3
+(1 row)
+
+ setval 
+--------
+      3
+(1 row)
+
+ setval 
+--------
+      7
+(1 row)
+
+COMMIT
+
+Количество строк по таблицам (включая начальные справочники):
+  users                 3000
+  user_document         4631
+  operating_area           4
+  car                    300
+  rate                     3
+  booking              10000
+  rent                  7612
+  car_inspection        7612
+  defect                2948
+  defect_photo          5886
+  refund                 678
+  fine                  2287
+  payment              10577
+  service                  3
+  service_order          633
+  spare_part               7
+  service_job           1624
+
+Готово: транзакция успешно зафиксирована.
+   table_name   | row_count 
+----------------+-----------
+ booking        |     10000
+ car            |       300
+ car_inspection |      7612
+ defect         |      2948
+ defect_photo   |      5886
+ fine           |      2287
+ operating_area |         4
+ payment        |     10577
+ rate           |         3
+ refund         |       678
+ rent           |      7612
+ service        |         3
+ service_job    |      1624
+ service_order  |       633
+ spare_part     |         7
+ user_document  |      4631
+ users          |      3000
+(17 rows)
+
+ inspection_car_mismatch | fine_rent_mismatch | service_car_mismatch | completed_without_rent 
+-------------------------+--------------------+----------------------+------------------------
+                       0 |                  0 |                    0 |                      0
+(1 row)
+

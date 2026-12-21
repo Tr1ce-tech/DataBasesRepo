@@ -1,0 +1,95 @@
+BEGIN
+SET
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+CREATE TABLE
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE PROCEDURE
+CREATE PROCEDURE
+COMMIT
+BEGIN
+SET
+SET
+CREATE FUNCTION
+CREATE FUNCTION
+INSERT 0 1
+INSERT 0 2
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B01
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Конфликт с бронированием №-1
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B02
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B03
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Конфликт с бронированием №-1
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B04
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Некорректный период бронирования
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B05
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Конфликт с активной арендой №-1
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B06
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Автомобиль находится в обслуживании. Заказ №-1
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B07
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Автомобиль -1 недоступен. Статус: service
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B08
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B09
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Конфликт с бронированием №-3
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS B10
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D01
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Осмотр №-999 не существует
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D02
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Дата обнаружения повреждения раньше даты осмотра
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D03
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Дефект уже зарегистрирован под номером -1
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D04
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D05
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D06
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D07
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Осмотр №-1 не открыт для регистрации повреждений
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D08
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Дефект №-1 нельзя изменить или удалить: осмотр не является черновиком
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D09
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Дефект №-1 нельзя изменить или удалить: осмотр не является черновиком
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D10
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Дефект уже зарегистрирован под номером -3
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS D11
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Бронирование принадлежит другому пользователю
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S01
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Пользователь не найден или заблокирован
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S02
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Нет подтверждённых действующих документов
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S03
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Начальный осмотр не соответствует бронированию
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S04
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Автомобиль находится в обслуживании
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S05
+psql:sql/lab6_tests.sql:210: NOTICE:  Аренда №7613 начата
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S06
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Бронирование не подтверждено
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS S07
+psql:sql/lab6_tests.sql:210: NOTICE:  Аренда №-101 завершена. Итоговая стоимость: 990.00
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F01
+psql:sql/lab6_tests.sql:210: NOTICE:  Аренда №-102 завершена. Итоговая стоимость: 990.00
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F02
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Завершение вне разрешённой зоны. Расстояние: 6631.85 км
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F03
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Некорректные конечные показания одометра
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F04
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Контрольный осмотр не соответствует аренде
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F05
+psql:sql/lab6_tests.sql:210: NOTICE:  Аренда №-106 завершена. Итоговая стоимость: 990.00
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [P0001] Аренда уже завершена
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F06
+psql:sql/lab6_tests.sql:210: NOTICE:  Ожидаемая ошибка [23505] duplicate key value violates unique constraint "payment_rent_id_key"
+psql:sql/lab6_tests.sql:210: NOTICE:  PASS F07
+DO
+ROLLBACK

@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.backup
+*.dump
+~$*
+*.docx
+!lab1_rules_entities.docx
