@@ -9,3 +9,4 @@ __pycache__/
 ~$*
 *.docx
 !lab1_rules_entities.docx
+*.drawio
